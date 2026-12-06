@@ -9,6 +9,9 @@
  * Every text is plain English.
  */
 G.CHANGELOG = [
+  { d: '2026-12-06', at: '2026-12-06T12:23Z', title: 'Back to the game hub', new: [
+    'A new "All games" button at the top of the menu takes you back to the game hub, where you can pick another game. You stay signed in with the same account.'
+  ] },
   { d: '2026-11-23', at: '2026-11-23T17:10Z', title: 'Status conditions on your Pokémon', new: [
     'Wild Pokémon can now leave a status on you when they hit you, depending on the type of the hit. Fire burns you and Poison or Bug poisons you, both taking a little health over time. Grass seeds you with Leech Seed, which also drains a little health. Ice chills you, so you move slower. Electric paralyzes you: you move a little slower and now and then can\'t move or attack for a moment. Psychic or Fairy confuses you and reverses your movement. Ghost or Dark curses you and halves your healing.',
     'A tag over your Pokémon\'s head shows its status (BRN, PSN, PAR...) and blinks as it wears off. You only have one status at a time, and after one ends you are safe from a new one for a couple of seconds. Health lost to a status never knocks you out: it stops at 1.',
